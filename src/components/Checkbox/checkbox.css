@@ -1,0 +1,38 @@
+
+/* reset */
+button {
+	all: unset;
+}
+
+.CheckboxRoot {
+	background-color: white;
+	width: 25px;
+	height: 25px;
+	border-radius: 4px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 2px 10px #49454f;
+}
+.CheckboxRoot:hover {
+	background-color: #6750a4;
+}
+.CheckboxRoot:focus {
+	box-shadow: 0 0 0 2px #49454f;
+}
+
+.CheckboxIndicator {
+	color: white;
+}
+
+.CheckboxRoot[data-state="checked"] {
+  background-color: #6750a4;
+  border: none;
+}
+
+.Label {
+	color: white;
+	padding-left: 15px;
+	font-size: 15px;
+	line-height: 1;
+}
