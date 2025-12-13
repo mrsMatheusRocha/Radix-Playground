@@ -1,4 +1,3 @@
-import * as React from "react";
 import { Dialog } from "radix-ui";
 import { Cross2Icon } from "@radix-ui/react-icons";
 import "./dialog.css";

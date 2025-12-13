@@ -38,9 +38,9 @@ const MySelect = () => (
     </Select.Portal>
   </Select.Root>
 );
-
-const SelectItem = React.forwardRef(
-  ({ children, className, ...props }, forwardedRef) => {
+//eslint
+const SelectItem = React.forwardRef<HTMLDivElement, { children: React.ReactNode; className?: string; value: string }>(
+  ({ children, className, ...props }, forwardedRef: React.Ref<HTMLDivElement>) => {
     return (
       <Select.Item
         className={classnames("SelectItem", className)}

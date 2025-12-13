@@ -1,4 +1,4 @@
-import * as React from "react";
+
 import { RadioGroup } from "radix-ui";
 import "./radio.css";
 
