@@ -1,7 +1,7 @@
 import { CheckIcon } from "@radix-ui/react-icons";
 import { Toast } from "radix-ui";
 import { useState } from "react";
-import "./style.css";
+import "./toast.css";
 
 const MyToast = () => {
   const [open, setOpen] = useState(false);
